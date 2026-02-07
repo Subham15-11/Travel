@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/320714638134387117/b6996661904242158e34777998148ea6/artifacts
+end_time: 1770467542395
+entry_point_name: ''
+experiment_id: '320714638134387117'
+lifecycle_stage: active
+run_id: b6996661904242158e34777998148ea6
+run_name: Ridge
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770467542297
+status: 4
+tags: []
+user_id: Dell

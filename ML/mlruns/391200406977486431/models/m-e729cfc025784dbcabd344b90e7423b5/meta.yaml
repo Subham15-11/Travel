@@ -1,0 +1,10 @@
+artifact_location: file:///D:/Labmentiix/Travel/ML/mlruns/391200406977486431/models/m-e729cfc025784dbcabd344b90e7423b5/artifacts
+creation_timestamp: 1770445294853
+experiment_id: '391200406977486431'
+last_updated_timestamp: 1770445303185
+model_id: m-e729cfc025784dbcabd344b90e7423b5
+model_type: null
+name: model
+source_run_id: 431aea6a372f42feb2d44191acfe01d6
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/320714638134387117/067f63a353dd4374b4de8454c160efc6/artifacts
+end_time: 1770467837214
+entry_point_name: ''
+experiment_id: '320714638134387117'
+lifecycle_stage: active
+run_id: 067f63a353dd4374b4de8454c160efc6
+run_name: XGBoost
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770467832497
+status: 3
+tags: []
+user_id: Dell

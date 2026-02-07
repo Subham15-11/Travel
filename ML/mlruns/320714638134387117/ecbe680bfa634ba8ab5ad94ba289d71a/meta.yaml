@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/320714638134387117/ecbe680bfa634ba8ab5ad94ba289d71a/artifacts
+end_time: 1770467365031
+entry_point_name: ''
+experiment_id: '320714638134387117'
+lifecycle_stage: active
+run_id: ecbe680bfa634ba8ab5ad94ba289d71a
+run_name: RandomForest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770467279195
+status: 4
+tags: []
+user_id: Dell

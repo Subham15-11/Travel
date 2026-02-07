@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/610247369544270033/04e1dc97ff0c4d3298800df978eab776/artifacts
+end_time: 1770014984800
+entry_point_name: ''
+experiment_id: '610247369544270033'
+lifecycle_stage: active
+run_id: 04e1dc97ff0c4d3298800df978eab776
+run_name: LinearRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770014980414
+status: 3
+tags: []
+user_id: Dell

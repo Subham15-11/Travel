@@ -1,0 +1,37 @@
+artifact_path: file:///D:/Labmentiix/Travel/ML/mlruns/610247369544270033/models/m-73e0486421954d638d0d4d87ae1f0e6c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.0
+is_signature_from_type_hint: false
+mlflow_version: 3.4.0
+model_id: m-73e0486421954d638d0d4d87ae1f0e6c
+model_size_bytes: 253291
+model_uuid: m-73e0486421954d638d0d4d87ae1f0e6c
+prompts: null
+run_id: 40f8972c14ef4d54a509439c1fb3503a
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "travelCode", "required": true}, {"type": "long",
+    "name": "userCode", "required": true}, {"type": "double", "name": "days", "required":
+    true}, {"type": "double", "name": "price", "required": true}, {"type": "double",
+    "name": "cost_per_day", "required": true}, {"type": "double", "name": "stay_value",
+    "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-02-02 06:50:12.929534'

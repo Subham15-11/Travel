@@ -1,0 +1,37 @@
+artifact_path: file:///D:/Labmentiix/Travel/ML/mlruns/253930338866179889/models/m-03b3c6ff60d2491a814345bdddef82e7/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.0
+is_signature_from_type_hint: false
+mlflow_version: 3.4.0
+model_id: m-03b3c6ff60d2491a814345bdddef82e7
+model_size_bytes: 2110
+model_uuid: m-03b3c6ff60d2491a814345bdddef82e7
+prompts: null
+run_id: e97d6bee026b49648850fb9dbe8db234
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "travelCode", "required": true}, {"type": "long",
+    "name": "userCode", "required": true}, {"type": "double", "name": "time", "required":
+    true}, {"type": "double", "name": "distance", "required": true}, {"type": "double",
+    "name": "price_per_km", "required": true}, {"type": "double", "name": "speed_factor",
+    "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-02-02 06:43:43.247431'

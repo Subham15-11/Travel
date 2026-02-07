@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/610247369544270033/33c0e6a77989444ca02bb7ae60a30f3d/artifacts
+end_time: 1770015023544
+entry_point_name: ''
+experiment_id: '610247369544270033'
+lifecycle_stage: active
+run_id: 33c0e6a77989444ca02bb7ae60a30f3d
+run_name: LightGBM
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770015019623
+status: 3
+tags: []
+user_id: Dell

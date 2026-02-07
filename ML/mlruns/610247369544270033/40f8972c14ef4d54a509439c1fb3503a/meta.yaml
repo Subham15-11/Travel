@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/610247369544270033/40f8972c14ef4d54a509439c1fb3503a/artifacts
+end_time: 1770015016040
+entry_point_name: ''
+experiment_id: '610247369544270033'
+lifecycle_stage: active
+run_id: 40f8972c14ef4d54a509439c1fb3503a
+run_name: GradientBoosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770015006919
+status: 3
+tags: []
+user_id: Dell

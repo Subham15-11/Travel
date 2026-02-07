@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/253930338866179889/59ba798ca6cf4f58b89b845f082b2e83/artifacts
+end_time: 1770014799840
+entry_point_name: ''
+experiment_id: '253930338866179889'
+lifecycle_stage: active
+run_id: 59ba798ca6cf4f58b89b845f082b2e83
+run_name: ExtraTrees
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770014749394
+status: 3
+tags: []
+user_id: Dell

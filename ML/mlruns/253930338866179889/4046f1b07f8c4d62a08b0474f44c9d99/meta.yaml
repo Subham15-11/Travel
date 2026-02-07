@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/Labmentiix/Travel/ML/mlruns/253930338866179889/4046f1b07f8c4d62a08b0474f44c9d99/artifacts
+end_time: 1770014639658
+entry_point_name: ''
+experiment_id: '253930338866179889'
+lifecycle_stage: active
+run_id: 4046f1b07f8c4d62a08b0474f44c9d99
+run_name: Lasso
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770014631942
+status: 3
+tags: []
+user_id: Dell
